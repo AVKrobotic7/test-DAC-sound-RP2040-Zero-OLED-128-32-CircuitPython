@@ -1,6 +1,6 @@
-# 🔊🎮 PATRIOT (Part 3) — RP2040-Zero Handheld Arcade Console with I2S Digital Audio (`MAX98357` / `UDA1334A`)
+# 🔊🎮 PATRIOT (Part 3) — RP2040-Zero Handheld Arcade Console with I2S Digital Audio (`MAX98357` / `UDA1334A`) test sound.
 
-**Author:** Oleksii Volodymyrovych Kravchenko (**AVKROBOTICS**)  
+**Author:**  (**AVKROBOTICS**)  
 **Location:** Kyiv, Ukraine  
 **Platform:** Waveshare **RP2040-Zero** (Dual-Core Arm Cortex-M0+ @ 133 MHz, 264 KB SRAM, 2 MB Flash) + **OLED 128×32** (SSD1306 I2C) + **I2S Digital Audio DAC & Class-D Amplifier**
 
@@ -13,6 +13,11 @@
 | ![MAX98357 Mono I2S Schematic](docs/max98357_schematic.png) | ![UDA1334A + PAM8403 Stereo Schematic](docs/uda1334_pam8403_schematic.png) |
 
 ---
+## 📸 Assembled Hardware Prototypes
+
+| Stereo Version (`UDA1334A` + `PAM8403`) | Final Mono Console (`MAX98357` + `RP2040-Zero`) |
+| :---: | :---: |
+| ![Stereo Prototype](docs/photo1.png) | ![Final Mono Console](docs/photo2.png) |
 
 ## 📖 Project Overview
 
