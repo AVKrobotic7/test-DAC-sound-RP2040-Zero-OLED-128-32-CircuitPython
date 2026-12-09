@@ -17,7 +17,7 @@
 
 | Stereo Version (`UDA1334A` + `PAM8403`) | Final Mono Console (`MAX98357` + `RP2040-Zero`) |
 | :---: | :---: |
-| ![Stereo Prototype](docs/photo1.png) | ![Final Mono Console](docs/photo2.png) |
+| ![Stereo Prototype](docs/console_demo.png) | ![Final Mono Console](docs/console_demo1.png) |
 
 ## 📖 Project Overview
 
